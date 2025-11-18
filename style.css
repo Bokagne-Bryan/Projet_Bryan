@@ -1,0 +1,56 @@
+#container{
+    width: 1200px;
+    background-color:#fafafa;
+    margin:0 auto;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+#header{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #505050;
+}
+.header_logo{
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style-type: none;
+}
+
+nav ul li:hover{
+   padding: 10px;
+   border-radius: 5px;
+   color: white;
+   background: #454545;
+    text-align: center;
+    cursor: pointer;
+}
+
+/****debut du main****/
+#main_container{
+    padding:20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+#main_container div{
+    width: 100%;
+    border-radius: 5px;
+    text-align: center;
+    height: 50px;
+    background: red;
+}
